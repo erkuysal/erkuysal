@@ -33,7 +33,7 @@ I'm a backend software engineer in Kocaeli, Türkiye. I like owning a product en
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,go,ts,cs,django,fastapi,dotnet,react,vue,postgres,redis,docker,linux,aws,cloudflare,prometheus&perline=8&theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cgo%2Cts%2Ccs%2Cdjango%2Cfastapi%2Cdotnet%2Creact%2Cvue%2Cpostgres%2Credis%2Cdocker%2Clinux%2Caws%2Ccloudflare%2Cprometheus&perline=8&theme=dark">
     <img alt="Python, Go, TypeScript, C#, Django, FastAPI, .NET, React, Vue, PostgreSQL, Redis, Docker, Linux, AWS, Cloudflare, Prometheus" src="https://skillicons.dev/icons?i=py,go,ts,cs,django,fastapi,dotnet,react,vue,postgres,redis,docker,linux,aws,cloudflare,prometheus&perline=8&theme=light">
   </picture>
 </p>
