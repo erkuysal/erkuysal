@@ -4,8 +4,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=F2C98A&center=true&vCenter=true&width=640&lines=Backend+software+engineer;Python+%26+Go;Real-time+systems+%26+AI+tooling;Curious+by+nature%2C+builder+by+habit.">
-    <img alt="Backend software engineer. Python and Go. Real-time systems and AI tooling." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=2E5A3C&center=true&vCenter=true&width=640&lines=Backend+software+engineer;Python+%26+Go;Real-time+systems+%26+AI+tooling;Curious+by+nature%2C+builder+by+habit.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=F2C98A&center=true&vCenter=true&width=640&lines=Software+engineer;Python+%26+Go;Real-time+systems+%26+AI+tooling;Curious+by+nature%2C+builder+by+habit.">
+    <img alt="Software engineer. Python and Go. Real-time systems and AI tooling." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=2E5A3C&center=true&vCenter=true&width=640&lines=Software+engineer;Python+%26+Go;Real-time+systems+%26+AI+tooling;Curious+by+nature%2C+builder+by+habit.">
   </picture>
 </p>
 
@@ -17,7 +17,7 @@
 
 ### Hi, I'm Erk
 
-I'm a backend software engineer in Kocaeli, Türkiye. I like owning a product end to end: the service, the database, the UI and the server it all runs on. My main languages are **Python** and **Go**, and lately most of my time goes into **real-time systems** and **AI tooling**.
+I'm a software engineer in Kocaeli, Türkiye. I like owning a product end to end: the service, the database, the UI and the server it all runs on. My main languages are **Python** and **Go**, and lately most of my time goes into **real-time systems** and **AI tooling**.
 
 ### What I'm building
 
